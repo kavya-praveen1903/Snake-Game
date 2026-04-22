@@ -61,11 +61,11 @@ g++ game.cpp -o game -lraylib -lopengl32 -lgdi32 -lwinmm
 ## 📂 Project Structure
 ```
 Snake-Game/
+│── README.md
 │── game.cpp
 │── bgm.mp3
 │── eat.wav
 │── over.wav
-│── README.md
 ```
 
 ---
