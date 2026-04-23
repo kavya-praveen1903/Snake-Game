@@ -39,7 +39,9 @@ This project is an implementation of the classic Snake Game with enhanced gamepl
 ---
 
 ## 🎮 Controls
-- Arrow Keys → Move the snake  
+- Arrow Keys → Move the snake
+- P → Pause
+- R → Restart
 - ESC → Exit the game  
 
 ---
