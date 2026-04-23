@@ -67,9 +67,3 @@ Snake-Game/
 │── eat.wav
 │── over.wav
 ```
-
----
-
-## 👩‍💻 Author
-**Kavya P**  
-GitHub: https://github.com/kavya-praveen1903
