@@ -18,7 +18,7 @@ This project is an implementation of the classic Snake Game with enhanced gamepl
   - Self-collision (snake body)  
 - Integrated sound effects (background music and events)  
 - Enhanced UI with clean graphics  
-- Instruction and game-over screens  
+- Instruction and game-over screen 
 
 ---
 
@@ -34,7 +34,7 @@ This project is an implementation of the classic Snake Game with enhanced gamepl
 - Data structures for dynamic snake body management  
 - Collision detection logic  
 - State management (menu, gameplay, game over)  
-- Audio integration in games  
+- Audio integration in game
 
 ---
 
